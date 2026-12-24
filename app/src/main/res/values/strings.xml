@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ChatGPT STT</string>
+
+    <!-- Header -->
+    <string name="home">Home</string>
+    <string name="save_session">Save</string>
+    <string name="logout">Logout</string>
+
+    <!-- Status -->
+    <string name="status_starting">Loading ChatGPT…</string>
+    <string name="status_login_hint">Sign in above. Your session is saved automatically.</string>
+    <string name="status_not_logged_in">Not logged in — sign in above.</string>
+    <string name="status_saving_session">Saving session…</string>
+    <string name="status_signed_in">Signed in as %1$s%2$s</string>
+    <string name="status_plan_suffix"> · %1$s</string>
+    <string name="status_ready">Transcription ready — tap Insert, Copy or Share.</string>
+    <string name="status_recording">Recording… %1$s — tap Stop when done.</string>
+    <string name="status_transcribing">Transcribing…</string>
+    <string name="status_refreshing">Session expired — refreshing login session…</string>
+    <string name="status_using_saved">Using saved session. (Refresh failed: %1$s)</string>
+    <string name="status_not_logged_in_reason">Not logged in — sign in above. (%1$s)</string>
+    <string name="status_recording_cancelled">Recording cancelled.</string>
+    <string name="status_too_short">Recording was too short — try again.</string>
+    <string name="status_empty_transcript">The server returned an empty transcript.</string>
+    <string name="status_transcribe_failed">Transcription failed: %1$s</string>
+    <string name="status_recording_failed">Could not start recording: %1$s</string>
+    <string name="status_logged_out">Logged out. Sign in above.</string>
+
+    <!-- Recorder / transcript -->
+    <string name="record">● Record</string>
+    <string name="stop">■ Stop</string>
+    <string name="transcribing_button">Transcribing…</string>
+    <string name="transcript_hint">Your transcript will appear here…</string>
+    <string name="copy">Copy</string>
+    <string name="insert">Insert</string>
+    <string name="share">Share</string>
+    <string name="clear">Clear</string>
+    <string name="nothing_to_copy">Nothing to copy yet.</string>
+    <string name="nothing_to_insert">Nothing to insert yet.</string>
+    <string name="nothing_to_share">Nothing to share yet.</string>
+    <string name="copied">Copied to clipboard.</string>
+    <string name="share_failed">No app available to share with.</string>
+    <string name="mic_permission_denied">Microphone permission is required to record.</string>
+    <string name="please_wait">Please wait for the transcription to finish.</string>
+    <string name="open_chatgpt_first">Open https://chatgpt.com and log in first.</string>
+    <string name="link_open_failed">No app available to open this link.</string>
+    <string name="session_expired">Session expired. Please sign in again above.</string>
+    <string name="not_logged_in_yet">Not logged in yet. Sign in above first.</string>
+    <string name="session_saved">Session saved.</string>
+    <string name="session_save_failed">Couldn\'t save session: %1$s</string>
+
+    <!-- Dialogs -->
+    <string name="logout_title">Log out?</string>
+    <string name="logout_message">This removes saved cookies, the session token, WebView storage and the transcript from the app.</string>
+    <string name="cancel">Cancel</string>
+    <string name="web_load_error">Could not load the page. Check your internet connection.</string>
+</resources>
